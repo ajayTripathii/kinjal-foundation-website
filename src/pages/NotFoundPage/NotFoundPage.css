@@ -1,0 +1,65 @@
+.nf-body {
+  padding: 64px 0 80px;
+  background: var(--bg-mint);
+}
+
+.nf-inner {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.nf-icon {
+  font-size: 5rem;
+  color: var(--green-dark);
+  opacity: 0.6;
+  margin-bottom: 16px;
+}
+
+.nf-inner h2 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+}
+
+.nf-inner p {
+  color: var(--muted-soft);
+  font-size: 1rem;
+  margin-bottom: 28px;
+}
+
+.nf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 44px;
+}
+
+.nf-quick-links h3 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.nf-link-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nf-link-grid a {
+  display: inline-block;
+  padding: 9px 16px;
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.nf-link-grid a:hover {
+  background: var(--green-dark);
+  color: var(--white);
+  border-color: var(--green-dark);
+}

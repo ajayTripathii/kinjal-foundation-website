@@ -1,0 +1,138 @@
+.legal-page-body {
+  padding: 52px 0 76px;
+  background: var(--bg-mint);
+}
+
+.legal-article-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.legal-sidebar-nav {
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 24px;
+  position: sticky;
+  top: 90px;
+  box-shadow: var(--shadow-sm);
+}
+
+.legal-sidebar-nav h4 {
+  font-size: 1rem;
+  margin-bottom: 14px;
+  color: var(--dark);
+}
+
+.legal-sidebar-nav nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.legal-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.legal-nav-link:hover {
+  background: var(--bg-mint);
+  color: var(--green-dark);
+}
+
+.legal-nav-link.active {
+  background: var(--green-dark);
+  color: var(--white);
+}
+
+.legal-contact-cta {
+  border-top: 1px solid var(--border-soft);
+  padding-top: 18px;
+  text-align: center;
+}
+
+.legal-contact-cta p {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.legal-content-main {
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 36px;
+  box-shadow: var(--shadow-sm);
+}
+
+.legal-content-main h2 {
+  font-size: 1.75rem;
+  margin-bottom: 8px;
+}
+
+.legal-effective {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.legal-section {
+  margin-bottom: 24px;
+}
+
+.legal-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--green-dark);
+}
+
+.legal-section p {
+  font-size: 0.95rem;
+  color: var(--muted-soft);
+  line-height: 1.75;
+}
+
+.legal-contact-note {
+  margin-top: 32px;
+  padding: 16px 20px;
+  background: var(--bg-mint);
+  border: 1px solid var(--border-mint);
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--dark);
+}
+
+.legal-contact-note i {
+  color: var(--green-dark);
+  font-size: 1.1rem;
+  margin-top: 2px;
+}
+
+.legal-contact-note a {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .legal-article-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-sidebar-nav {
+    position: static;
+  }
+}

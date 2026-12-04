@@ -1,0 +1,49 @@
+.sdg-section {
+  padding: 58px 0;
+  background-color: var(--white);
+}
+
+.sdg-card {
+  background-color: #f1f1f1;
+  border-radius: 18px;
+  padding: 42px 28px;
+  text-align: center;
+}
+
+.sdg-subheading {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  margin-bottom: 6px;
+}
+
+.sdg-heading {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 28px;
+}
+
+.sdg-image-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.sdg-image {
+  width: 90%;
+  max-width: 980px;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .sdg-card {
+    padding: 28px 16px;
+  }
+
+  .sdg-image {
+    width: 100%;
+  }
+}

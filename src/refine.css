@@ -1,0 +1,63 @@
+/* Kinjal Bharat Foundation — refinement layer (loaded after premium.css). Font stays Montserrat everywhere. */
+:root{--kb-ease2:cubic-bezier(.22,1,.36,1)}
+
+/* ── Type scale: sharp, consistent headings across every page ── */
+main .section-heading{font-size:clamp(1.6rem,2.7vw,2.4rem);font-weight:800;line-height:1.22;letter-spacing:-.3px;color:#14382a}
+main .section-eyebrow{font-size:.8rem;font-weight:700;letter-spacing:1.4px}
+main .section-lead,.team-lead{font-size:1rem;line-height:1.75}
+.program-detail-section h2,.ev-section h2{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:800;color:#14382a}
+.program-block h3,.program-sidebar-card h3{font-size:1.2rem;font-weight:800;color:#14382a}
+.program-intro,.program-block p{font-size:.97rem;line-height:1.8}
+
+/* ── Hero: arrow buttons + thumbnail progress (reference-style) ── */
+.hero-controls{position:absolute;z-index:5;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:999px;background:rgba(8,32,20,.55);backdrop-filter:blur(8px)}
+.hero-ctrl-btn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:0;background:#fff;cursor:pointer;transition:transform .25s,background .25s}
+.hero-ctrl-btn:hover{background:#ff8c1a;transform:scale(1.08)}
+.hero-ctrl-btn img{width:16px;height:16px}
+.hero-thumbs{display:flex;gap:8px}
+.hero-thumb{position:relative;width:62px;height:42px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;background:#000;cursor:pointer;opacity:.6;transition:opacity .3s,border-color .3s,transform .3s}
+.hero-thumb img{width:100%;height:100%;object-fit:cover}
+.hero-thumb.active{opacity:1;border-color:#ff8c1a;transform:translateY(-3px)}
+.hero-thumb-bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:#ff8c1a}
+.hero-thumb.active .hero-thumb-bar{animation:kbThumbFill 5.5s linear forwards}
+.hero-thumb.active.is-paused .hero-thumb-bar{animation-play-state:paused}
+@keyframes kbThumbFill{to{width:100%}}
+@media(max-width:576px){.hero-thumb{width:44px;height:32px}.hero-ctrl-btn{width:34px;height:34px}.hero-controls{gap:8px;padding:6px 8px}}
+
+/* ── Team + testimonials: auto-sliding tracks ── */
+.team-grid{display:flex!important;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 4px 22px;max-width:none!important;margin:0!important}
+.team-grid::-webkit-scrollbar,.occasion-carousel-track::-webkit-scrollbar{display:none}
+.team-grid .team-card{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start}
+@media(max-width:960px){.team-grid .team-card{flex-basis:calc((100% - 24px)/2)}}
+@media(max-width:600px){.team-grid .team-card{flex-basis:86%}}
+.occasion-carousel-track{scrollbar-width:none}
+.occasion-card.kb-testi-card{flex:0 0 min(360px,86%)}
+
+/* ── Cards: staggered entrance, lift, image zoom, accent bar ── */
+@keyframes kbCardIn{from{opacity:0;transform:translateY(34px) scale(.96)}to{opacity:1;transform:none}}
+.reveal-section.is-visible :is(.kj-feature-card,.appeal-card,.project-card,.event-card,.news-card,.impact-stat-card,.kb-testi-card){animation:kbCardIn .75s var(--kb-ease2) both}
+.reveal-section.is-visible :is(.appeals-grid,.projects-cards-grid,.events-grid,.news-carousel-track,.kj-features-grid)>*:nth-child(2){animation-delay:.1s}
+.reveal-section.is-visible :is(.appeals-grid,.projects-cards-grid,.events-grid,.news-carousel-track,.kj-features-grid)>*:nth-child(3){animation-delay:.2s}
+.reveal-section.is-visible :is(.appeals-grid,.projects-cards-grid,.events-grid,.news-carousel-track,.kj-features-grid)>*:nth-child(4){animation-delay:.3s}
+.reveal-section.is-visible :is(.appeals-grid,.projects-cards-grid,.events-grid,.news-carousel-track)>*:nth-child(5){animation-delay:.4s}
+.reveal-section.is-visible :is(.appeals-grid,.projects-cards-grid,.events-grid,.news-carousel-track)>*:nth-child(6){animation-delay:.5s}
+.ev-card,.program-sidebar-card,.program-block{animation:kbCardIn .7s var(--kb-ease2) both}
+.ev-card:nth-child(2){animation-delay:.1s}.ev-card:nth-child(3){animation-delay:.2s}.ev-card:nth-child(4){animation-delay:.3s}
+:is(.appeal-card,.project-card,.event-card,.news-card,.ev-card,.team-card,.kj-feature-card){position:relative;border-radius:20px;transition:transform .4s var(--kb-ease2),box-shadow .4s ease,border-color .3s}
+:is(.appeal-card,.project-card,.event-card,.news-card,.ev-card,.team-card)::after{content:'';position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#0f6b53,#2ca36b,#ff8c1a);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--kb-ease2)}
+:is(.appeal-card,.project-card,.event-card,.news-card,.ev-card,.team-card):hover{transform:translateY(-10px);box-shadow:0 30px 60px rgba(15,107,83,.2)}
+:is(.appeal-card,.project-card,.event-card,.news-card,.ev-card,.team-card):hover::after{transform:scaleX(1)}
+:is(.appeal-img-wrap,.project-card-img-wrap,.event-img-wrap,.news-img-wrap,.ev-card-img,.team-img-wrap) img{transition:transform .8s var(--kb-ease2)}
+:is(.appeal-card,.project-card,.event-card,.news-card,.ev-card,.team-card):hover :is(.appeal-img-wrap,.project-card-img-wrap,.event-img-wrap,.news-img-wrap,.ev-card-img,.team-img-wrap) img{transform:scale(1.1)}
+:is(.appeal-title,.project-card-title,.event-card-title,.news-title,.team-card-title,.ev-card-body h3) {font-size:1.12rem;font-weight:800;line-height:1.35;color:#14382a}
+:is(.appeal-title,.project-card-title,.event-card-title,.news-title,.ev-card-body h3) a:hover{color:#d4600b}
+:is(.project-read-link,.event-more-link,.news-read-link,.ev-btn){font-weight:700;transition:gap .3s,color .3s}
+:is(.project-read-link,.event-more-link,.news-read-link,.ev-btn):hover{color:#d4600b}
+.event-date-pill,.ev-date{background:linear-gradient(135deg,#d4600b,#ff8c1a);color:#fff;font-weight:700;border-radius:999px;box-shadow:0 8px 18px rgba(212,96,11,.35)}
+
+/* ── Volunteer + Support-a-Child pages: reference-style photo background ── */
+.involved-section{background:linear-gradient(180deg,rgba(7,36,22,.88),rgba(10,60,38,.82)),url('/assets/img/web/banner-2-slide-1.jpg') center/cover fixed no-repeat!important}
+.involved-info-col .section-heading,.involved-info-col .involved-lead{color:#fff}
+.involved-info-col .section-eyebrow{color:#ffc06d}
+@media(max-width:900px){.involved-section{background-attachment:scroll!important}}
+@media(prefers-reduced-motion:reduce){.reveal-section.is-visible *{animation:none!important}.ev-card,.program-sidebar-card,.program-block{animation:none}.hero-thumb.active .hero-thumb-bar{animation:none;width:100%}}

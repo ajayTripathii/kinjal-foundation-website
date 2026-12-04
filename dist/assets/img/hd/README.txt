@@ -1,0 +1,1 @@
+Kinjal Bharat Foundation photographic assets. These are the original high-resolution JPEGs included with the project. The main photography files are 3840 pixels wide (some portrait photos are 3684-3696 pixels wide). Use these originals for page imagery; avoid replacing them with small thumbnails or re-saving them at low quality.

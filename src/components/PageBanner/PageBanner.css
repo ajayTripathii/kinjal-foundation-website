@@ -1,0 +1,75 @@
+/* Shared inner-page banner: use the same high-resolution foundation artwork on every route. */
+.page-banner-ngo {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(105deg, rgba(9, 54, 36, .88) 0%, rgba(20, 83, 47, .78) 52%, rgba(13, 54, 34, .82) 100%),
+    url('/assets/img/hd/banner-2-slide-1.jpg') center 46% / cover no-repeat;
+  color: var(--white);
+  padding: clamp(48px, 6vw, 76px) 0 clamp(42px, 5vw, 62px);
+  text-align: center;
+}
+
+.page-banner-ngo::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(7, 38, 26, .16), transparent 48%, rgba(7, 38, 26, .18));
+  pointer-events: none;
+}
+
+.page-banner-inner { max-width: 900px; position: relative; }
+.page-banner-eyebrow {
+  display: inline-block;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #ffd39b;
+  margin-bottom: 10px;
+}
+.page-banner-title {
+  font-size: clamp(1.8rem, 3.2vw, 2.75rem);
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.2;
+  text-shadow: 0 2px 14px rgba(0,0,0,.22);
+}
+.page-banner-subtitle {
+  font-size: 1rem;
+  color: rgba(255,255,255,.92);
+  margin: 0 auto 20px;
+  max-width: 720px;
+}
+.page-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: .84rem;
+  color: rgba(255,255,255,.92);
+  background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 7px 16px;
+  border-radius: 999px;
+  backdrop-filter: blur(5px);
+}
+.page-breadcrumb a { color: #ffd39b; font-weight: 700; }
+.page-breadcrumb a:hover { color: #fff; }
+@media (max-width: 600px) {
+  .page-banner-ngo { background-position: center, 56% center; padding: 42px 0 38px; }
+  .page-banner-subtitle { font-size: .92rem; }
+}
+
+/* Polished banner: decorative shapes, bigger type, crisp artwork */
+.page-banner-ngo{padding:clamp(64px,8vw,104px) 0 clamp(56px,7vw,88px)}
+.page-banner-shape{position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.page-banner-shape.shape-a{width:340px;height:340px;left:-110px;bottom:-170px;border:2px dashed rgba(255,211,155,.35)}
+.page-banner-shape.shape-b{width:220px;height:220px;right:-60px;top:-70px;background:radial-gradient(circle,rgba(255,140,26,.35),transparent 70%)}
+.page-banner-title{font-size:clamp(2rem,4.2vw,3.2rem);letter-spacing:-.3px}
+.page-breadcrumb{background:rgba(255,255,255,.12)}
+.page-breadcrumb .crumb-sep{opacity:.6}
+.page-breadcrumb .crumb-current{color:#fff;font-weight:700}

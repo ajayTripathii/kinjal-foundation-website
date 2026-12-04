@@ -1,0 +1,274 @@
+.donate-section-body,
+.festivals-directory-section {
+  padding: 52px 0 76px;
+}
+
+.donate-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 0.9fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.donate-form-card {
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.occasion-banner-mini {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg-mint);
+  border: 1px solid var(--border-mint);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.occasion-banner-mini img {
+  width: 74px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.occasion-banner-mini strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.occasion-banner-mini span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.donate-step {
+  margin-bottom: 26px;
+}
+
+.donate-label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.focus-chips-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.focus-select-chip {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-mint);
+  background: var(--bg-mint);
+  color: var(--dark);
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.focus-select-chip.active {
+  background: var(--green-dark);
+  color: var(--white);
+  border-color: var(--green-dark);
+}
+
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.amt-btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-mint);
+  background: var(--white);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+.amt-btn.active {
+  background: var(--orange);
+  color: var(--white);
+  border-color: var(--orange);
+}
+
+.custom-amt-input,
+.donor-fields-grid input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-mint);
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.custom-amt-input:focus,
+.donor-fields-grid input:focus {
+  border-color: var(--green-dark);
+}
+
+.donor-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.donate-submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+}
+
+.trust-box {
+  background: var(--bg-mint);
+  border: 1px solid var(--border-mint);
+  border-radius: 16px;
+  padding: 26px;
+}
+
+.trust-box h3 {
+  font-size: 1.15rem;
+  margin-bottom: 16px;
+}
+
+.trust-box ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.trust-box li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--dark-strong);
+}
+
+.trust-box li i {
+  color: var(--orange);
+  font-size: 1.2rem;
+}
+
+.donation-receipt-box {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.receipt-icon {
+  font-size: 3.4rem;
+  color: var(--green-dark);
+  margin-bottom: 10px;
+}
+
+.receipt-meta {
+  background: var(--bg-mint);
+  border: 1px solid var(--border-mint);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 20px 0;
+  text-align: left;
+  display: grid;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.receipt-meta div {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Festivals Directory */
+.festivals-all-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.fest-dir-card {
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.fest-dir-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.fest-dir-img {
+  position: relative;
+  height: 170px;
+}
+
+.fest-dir-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fest-dir-img span {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.fest-dir-body {
+  padding: 16px;
+}
+
+.fest-dir-body h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.fest-dir-body p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.fest-dir-cta {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+@media (max-width: 992px) {
+  .donate-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .festivals-all-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .amount-grid,
+  .donor-fields-grid,
+  .festivals-all-grid {
+    grid-template-columns: 1fr;
+  }
+}

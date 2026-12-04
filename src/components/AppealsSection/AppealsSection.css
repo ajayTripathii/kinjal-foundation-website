@@ -1,0 +1,153 @@
+/* Together We Can Build A Better Future — compact auto slider */
+.ngo-home-appeals {
+  padding: 52px 0;
+  background: var(--white);
+  overflow: hidden;
+}
+
+.appeals-header-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.appeals-header-row > div:first-child {
+  max-width: 850px;
+}
+
+.appeals-header-row .section-heading {
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.22;
+  margin-bottom: 8px;
+}
+
+.appeals-header-row .section-lead {
+  font-size: .9rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+.appeals-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.appeal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-sage);
+  border: 1px solid var(--border-mint);
+  color: var(--green-dark);
+  font-size: .76rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.appeals-grid.appeals-slider-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 3px 16px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+}
+.appeals-slider-track::-webkit-scrollbar { display: none; }
+
+.appeal-card {
+  flex: 0 0 calc((100% - 36px) / 3);
+  min-width: 0;
+  min-height: 0;
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  scroll-snap-align: start;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.appeal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.appeal-img-wrap {
+  position: relative;
+  display: block;
+  height: 155px;
+  overflow: hidden;
+}
+.appeal-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+.appeal-card:hover .appeal-img-wrap img { transform: scale(1.05); }
+.appeal-tax-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--green-dark);
+  color: var(--white);
+  font-size: .68rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+.appeal-body {
+  padding: 14px 16px 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.appeal-title {
+  font-size: .95rem;
+  font-weight: 750;
+  color: var(--dark);
+  line-height: 1.35;
+  margin-bottom: 7px;
+}
+.appeal-title a:hover { color: var(--green-dark); }
+.appeal-body > p {
+  font-size: .8rem !important;
+  line-height: 1.45 !important;
+  margin-bottom: 9px !important;
+}
+.appeal-progress-block {
+  margin-top: auto;
+  margin-bottom: 11px;
+}
+.appeal-support-btn {
+  width: 100%;
+  padding: 8px 13px;
+  min-height: 38px;
+  font-size: .82rem;
+}
+.progress-top-row { font-size: .74rem; margin-bottom: 5px; }
+.progress-bar-track { height: 6px; margin-bottom: 6px; }
+.progress-stats-row { font-size: .7rem; }
+
+@media (max-width: 900px) {
+  .appeal-card { flex-basis: calc((100% - 18px) / 2); }
+}
+@media (max-width: 600px) {
+  .ngo-home-appeals { padding: 40px 0; }
+  .appeals-header-row { align-items: flex-start; flex-direction: column; margin-bottom: 18px; }
+  .appeal-card { flex-basis: min(82vw, 320px); }
+  .appeal-img-wrap { height: 145px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .appeals-grid.appeals-slider-track { scroll-behavior: auto; }
+  .appeal-card, .appeal-img-wrap img { transition: none; }
+}
