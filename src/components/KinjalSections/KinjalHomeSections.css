@@ -145,7 +145,13 @@
   color: var(--dark) !important;
   font-weight: 800;
   line-height: 1;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
+  width: fit-content;
+   background:
+    radial-gradient(circle at 85% 15%, rgba(238, 168, 83, 0.861), transparent 26%),
+    radial-gradient(circle at 8% 90%, rgba(37, 112, 16, 0.614), transparent 70%),
+    linear-gradient(115deg, #062b1e 0%, #ddf3ec 25%, #d6ddda 100%);
+  
 }
 
 .kj-volunteer-body h2 {
